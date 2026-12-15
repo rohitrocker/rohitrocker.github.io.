@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Rohit Singh - AI/ML and Generative AI Engineer. B.Tech Computer Science 2027, Greater Noida, Delhi NCR.">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding:0}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+</style>
+</head>
+<body>
+<title>Rohit Singh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: single reading column, rule-separated records; each project is an indexed entry with its stack declared first. */
+:root{
+  --bg:#F3F4F6;
+  --surface:#FFFFFF;
+  --surface-2:#E8EAED;
+  --ink:#15181B;
+  --ink-2:#525A63;
+  --ink-3:#828A93;
+  --rule:#D4D8DD;
+  --rule-strong:#B4BAC1;
+  --accent:#9C4707;
+  --on-accent:#FFFFFF;
+  --accent-soft:#F4E6D6;
+  --focus:#1B5FBF;
+  --shadow:0 1px 2px rgba(18,22,26,.05), 0 10px 28px -18px rgba(18,22,26,.22);
+
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#111315;
+    --surface:#181B1E;
+    --surface-2:#212529;
+    --ink:#E8EBEE;
+    --ink-2:#A2AAB2;
+    --ink-3:#737B84;
+    --rule:#292E33;
+    --rule-strong:#3A4047;
+    --accent:#E8A05A;
+    --on-accent:#15181B;
+    --accent-soft:#2B2017;
+    --focus:#82B2FF;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.7);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#111315;
+  --surface:#181B1E;
+  --surface-2:#212529;
+  --ink:#E8EBEE;
+  --ink-2:#A2AAB2;
+  --ink-3:#737B84;
+  --rule:#292E33;
+  --rule-strong:#3A4047;
+  --accent:#E8A05A;
+  --on-accent:#15181B;
+  --accent-soft:#2B2017;
+  --focus:#82B2FF;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--f-body);
+  font-size:16px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0 0 auto;
+  height:env(safe-area-inset-top,0px);z-index:10;
+  background:var(--surface);
+}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.02em}
+ul{margin:0;padding:0;list-style:none}
+
+.wrap{max-width:62rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ---------- header ---------- */
+.masthead{
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:20;
+  background:var(--surface);border-bottom:1px solid var(--rule);
+}
+.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.mark{font-family:var(--f-display);font-weight:800;font-size:1rem;letter-spacing:-.01em;text-decoration:none}
+.mark span{color:var(--accent)}
+.nav{display:flex;gap:1.1rem;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.nav a{color:var(--ink-2);text-decoration:none;padding-block:.2rem;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+@media (max-width:560px){ .nav{display:none} }
+
+/* ---------- hero ---------- */
+.hero{padding-block:3.4rem 2.6rem;border-bottom:1px solid var(--rule)}
+.eyebrow{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:1.1rem}
+.hero h1{font-size:clamp(2.4rem,7vw,4.1rem);font-weight:800;line-height:1.02}
+.hero .role{font-family:var(--f-display);font-weight:600;font-size:clamp(1.05rem,2.6vw,1.45rem);color:var(--ink-2);margin-top:.5rem;letter-spacing:-.01em}
+.hero p.lede{max-width:40rem;font-size:1.06rem;color:var(--ink-2);margin:1.3rem 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem;font-family:var(--f-mono);font-size:.76rem}
+.fact{border:1px solid var(--rule-strong);border-radius:2px;padding:.3rem .55rem;color:var(--ink-2)}
+.fact b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;
+  font-family:var(--f-mono);font-size:.82rem;
+  padding:.6rem .95rem;border-radius:3px;border:1px solid var(--rule-strong);
+  background:var(--surface);color:var(--ink);transition:border-color .15s,color .15s;
+}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.primary:hover{opacity:.88;color:var(--on-accent)}
+
+/* ---------- sections ---------- */
+section{padding-block:3rem;border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;align-items:baseline;gap:.9rem;margin-bottom:1.9rem;flex-wrap:wrap}
+.sec-head h2{font-size:1.5rem;font-weight:700}
+.sec-head .note{font-family:var(--f-mono);font-size:.74rem;color:var(--ink-3);letter-spacing:.04em}
+
+/* ---------- projects ---------- */
+.projects{display:flex;flex-direction:column;gap:1.1rem}
+.proj{
+  background:var(--surface);border:1px solid var(--rule);border-radius:4px;
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+}
+.proj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.proj h3{font-size:1.18rem;font-weight:700;min-width:0}
+.proj .kind{font-family:var(--f-mono);font-size:.72rem;color:var(--ink-3);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.stack{display:flex;flex-wrap:wrap;gap:.3rem;margin:.9rem 0 1.1rem}
+.chip{font-family:var(--f-mono);font-size:.71rem;background:var(--surface-2);color:var(--ink-2);padding:.22rem .45rem;border-radius:2px}
+.chip.key{background:var(--accent-soft);color:var(--accent)}
+.proj ul{display:flex;flex-direction:column;gap:.55rem}
+.proj li{position:relative;padding-left:1.05rem;font-size:.95rem;color:var(--ink-2);min-width:0}
+.proj li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--rule-strong);border-radius:50%}
+.proj li b{color:var(--ink);font-weight:600}
+.proj-foot{margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--rule);display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* ---------- experience / education records ---------- */
+.record{display:grid;grid-template-columns:11rem 1fr;gap:1.4rem;padding-block:1.3rem;border-top:1px solid var(--rule)}
+.record:first-of-type{border-top:0;padding-top:0}
+.record .when{font-family:var(--f-mono);font-size:.78rem;color:var(--ink-3);min-width:0}
+.record .what{min-width:0}
+.record h3{font-size:1.05rem;font-weight:700}
+.record .org{font-size:.92rem;color:var(--accent);margin-top:.15rem;font-weight:500}
+.record ul{display:flex;flex-direction:column;gap:.5rem;margin-top:.8rem}
+.record li{position:relative;padding-left:1.05rem;font-size:.95rem;color:var(--ink-2)}
+.record li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:var(--rule-strong);border-radius:50%}
+@media (max-width:640px){ .record{grid-template-columns:1fr;gap:.5rem} }
+
+/* ---------- skills ---------- */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(17rem,100%),1fr));gap:1.4rem}
+.skillgroup{min-width:0}
+.skillgroup h3{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:500;padding-bottom:.6rem;border-bottom:1px solid var(--rule);margin-bottom:.75rem}
+.skillgroup ul{display:flex;flex-wrap:wrap;gap:.3rem}
+.skillgroup li{font-family:var(--f-mono);font-size:.76rem;background:var(--surface-2);color:var(--ink-2);padding:.25rem .5rem;border-radius:2px}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:1rem}
+.cline{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:1rem 1.1rem;min-width:0}
+.cline .lbl{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:.4rem}
+.cline .val{font-family:var(--f-mono);font-size:.88rem;color:var(--ink);word-break:break-all;display:block}
+.cline a.val{text-decoration:none;border-bottom:1px solid var(--rule-strong)}
+.cline a.val:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.copy{
+  margin-top:.6rem;font-family:var(--f-mono);font-size:.72rem;cursor:pointer;
+  background:transparent;border:1px solid var(--rule-strong);color:var(--ink-2);
+  padding:.28rem .5rem;border-radius:2px;
+}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+
+footer{padding-block:2rem 2.6rem;font-family:var(--f-mono);font-size:.74rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important} }
+</style>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="mark" href="#top">ROHIT SINGH<span>.</span></a>
+    <nav class="nav">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <div class="eyebrow">Machine Learning &amp; Generative AI Engineer</div>
+    <h1>Rohit Singh</h1>
+    <div class="role">I build retrieval-augmented and machine learning systems in Python.</div>
+    <p class="lede">Computer Science undergraduate at IEC College of Engineering &amp; Technology, Greater Noida. Three projects taken end to end — log anomaly detection, semantic resume matching, and a RAG pipeline over lecture transcripts — each built with LangChain and FAISS/ChromaDB, served through FastAPI and containerised with Docker.</p>
+    <div class="facts">
+      <span class="fact"><b>B.Tech CSE</b> · 2023–2027</span>
+      <span class="fact">Greater Noida, <b>Delhi NCR</b></span>
+      <span class="fact">Open to <b>Gurugram · Noida · Delhi NCR · Remote</b></span>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/rohitrocker" target="_blank" rel="noopener">GitHub →</a>
+      <a class="btn" href="https://linkedin.com/in/rohit-singh-a97" target="_blank" rel="noopener">LinkedIn →</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="work"><div class="wrap">
+    <div class="sec-head">
+      <h2>Selected work</h2>
+      <span class="note">three systems, built end to end</span>
+    </div>
+
+    <div class="projects">
+
+      <!-- TODO Rohit: replace the href below with the OpsPilot-AI repo URL, and add the live demo link -->
+      <article class="proj">
+        <div class="proj-top">
+          <h3>OpsPilot-AI — Agentic Incident Diagnosis &amp; Resolution Copilot</h3>
+          <span class="kind">ML + RAG</span>
+        </div>
+        <div class="stack">
+          <span class="chip key">Python</span><span class="chip key">Scikit-learn</span><span class="chip">Pandas</span><span class="chip">NumPy</span>
+          <span class="chip key">LangChain</span><span class="chip key">RAG</span><span class="chip">FAISS / ChromaDB</span><span class="chip">LLMs</span>
+          <span class="chip">FastAPI</span><span class="chip">Docker</span>
+        </div>
+        <ul>
+          <li>Built an ML-powered incident detection system that analyses <b>HDFS logs</b> with Scikit-learn and Pandas to identify anomalous patterns and surface potential system incidents.</li>
+          <li>Integrated <b>Retrieval-Augmented Generation</b> over technical runbooks using LangChain with FAISS/ChromaDB vector search, returning context-aware troubleshooting recommendations.</li>
+          <li>Developed FastAPI endpoints for incident diagnosis and integrated LLM-based explanations into the analysis workflow.</li>
+          <li>Containerised application services using <b>Docker</b> for deployment and reproducibility.</li>
+        </ul>
+        <div class="proj-foot">
+          <a class="btn" href="https://github.com/rohitrocker" target="_blank" rel="noopener">View code →</a>
+        </div>
+      </article>
+
+      <!-- TODO Rohit: replace the href below with the AI Interview Prep repo URL -->
+      <article class="proj">
+        <div class="proj-top">
+          <h3>AI Interview Preparation &amp; Evaluation System</h3>
+          <span class="kind">NLP + LLM</span>
+        </div>
+        <div class="stack">
+          <span class="chip key">Python</span><span class="chip key">spaCy</span><span class="chip key">Sentence Transformers</span>
+          <span class="chip">Groq / Llama 3.3 70B</span><span class="chip">FastAPI</span><span class="chip">Streamlit</span>
+          <span class="chip">SQLAlchemy</span><span class="chip">Docker</span><span class="chip">pytest</span>
+        </div>
+        <ul>
+          <li>Developed an AI interview platform that parses <b>PDF/DOCX resumes</b> using spaCy NLP and extracts skills, education and experience.</li>
+          <li>Implemented semantic resume-job matching using <b>Sentence Transformers and cosine similarity</b> to identify matched, missing and partial skills.</li>
+          <li>Integrated <b>Groq Llama 3.3 70B</b> for personalised technical, HR and behavioural question generation, with a rule-based fallback.</li>
+          <li>Built a mock interview engine with semantic and keyword answer evaluation, Plotly analytics and personalised study-roadmap recommendations.</li>
+          <li>Developed FastAPI REST APIs, a Streamlit dashboard, SQLite/SQLAlchemy persistence, Docker deployment and automated API testing using <b>pytest</b>.</li>
+        </ul>
+        <div class="proj-foot">
+          <a class="btn" href="https://github.com/rohitrocker" target="_blank" rel="noopener">View code →</a>
+        </div>
+      </article>
+
+      <!-- TODO Rohit: replace the href below with the RAG Teaching Assistant repo URL -->
+      <article class="proj">
+        <div class="proj-top">
+          <h3>RAG-Based AI Teaching Assistant</h3>
+          <span class="kind">Retrieval</span>
+        </div>
+        <div class="stack">
+          <span class="chip key">Python</span><span class="chip key">LangChain</span><span class="chip key">FAISS</span>
+          <span class="chip">ChromaDB</span><span class="chip">Vector Embeddings</span><span class="chip">FastAPI</span>
+        </div>
+        <ul>
+          <li>Designed a <b>Retrieval-Augmented Generation</b> system to answer questions from unstructured video lecture transcripts.</li>
+          <li>Optimised document preprocessing, text chunking, semantic embeddings and vector search using FAISS/ChromaDB, <b>reducing retrieval latency by approximately 35%</b>.</li>
+          <li>Applied prompt engineering techniques to improve LLM response quality and reduce hallucinations.</li>
+          <li>Deployed the RAG pipeline using FastAPI and evaluated chunking and embedding strategies to improve retrieval accuracy.</li>
+        </ul>
+        <div class="proj-foot">
+          <a class="btn" href="https://github.com/rohitrocker" target="_blank" rel="noopener">View code →</a>
+        </div>
+      </article>
+
+    </div>
+  </div></section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience"><div class="wrap">
+    <div class="sec-head"><h2>Experience</h2></div>
+    <div class="record">
+      <div class="when">Jul 2026 – Aug 2026<br>Remote</div>
+      <div class="what">
+        <h3>Artificial Intelligence &amp; Machine Learning Intern</h3>
+        <div class="org">Maincrafts Technology</div>
+        <ul>
+          <li>Applied Python, Pandas and Scikit-learn to machine learning tasks involving data preprocessing, feature engineering, model development and evaluation.</li>
+          <li>Worked on end-to-end machine learning workflows, including data preparation, model training, evaluation and analysis of model performance.</li>
+          <li>Used Python-based data science tools and machine learning techniques to analyse datasets, build predictive models and strengthen practical AI/ML skills.</li>
+        </ul>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills"><div class="wrap">
+    <div class="sec-head"><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="skillgroup">
+        <h3>Languages</h3>
+        <ul><li>Python</li><li>Java</li><li>SQL</li></ul>
+      </div>
+      <div class="skillgroup">
+        <h3>Data Science &amp; Machine Learning</h3>
+        <ul><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Data Analysis</li><li>Data Preprocessing</li><li>Feature Engineering</li><li>Model Evaluation</li><li>Classification</li><li>Regression</li><li>Random Forest</li><li>CNN</li><li>NLP</li><li>Deep Learning</li></ul>
+      </div>
+      <div class="skillgroup">
+        <h3>NLP &amp; Generative AI</h3>
+        <ul><li>LangChain</li><li>RAG</li><li>Prompt Engineering</li><li>Vector Embeddings</li><li>FAISS</li><li>ChromaDB</li><li>spaCy</li><li>Sentence Transformers</li><li>OpenAI</li><li>Gemini</li><li>Claude</li><li>Groq</li></ul>
+      </div>
+      <div class="skillgroup">
+        <h3>Backend &amp; Deployment</h3>
+        <ul><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>Docker</li><li>Streamlit</li><li>GitHub Actions</li><li>pytest</li></ul>
+      </div>
+      <div class="skillgroup">
+        <h3>Databases</h3>
+        <ul><li>PostgreSQL</li><li>MySQL</li><li>SQL</li><li>MongoDB</li><li>SQLite</li><li>SQLAlchemy</li></ul>
+      </div>
+      <div class="skillgroup">
+        <h3>Tools &amp; Platforms</h3>
+        <ul><li>Git</li><li>GitHub</li><li>Jupyter Notebook</li><li>MLflow</li><li>Hugging Face</li></ul>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ============ BACKGROUND ============ -->
+  <section id="background"><div class="wrap">
+    <div class="sec-head"><h2>Background</h2></div>
+
+    <div class="record">
+      <div class="when">2023 – 2027</div>
+      <div class="what">
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+        <div class="org">IEC College of Engineering &amp; Technology — Greater Noida, India</div>
+      </div>
+    </div>
+
+    <div class="record">
+      <div class="when">2025 – 2026</div>
+      <div class="what">
+        <h3>Data Structures &amp; Algorithms</h3>
+        <div class="org">Take U Forward (TUF)</div>
+        <ul><li>Solved <b>200+ DSA problems</b>, strengthening algorithmic problem-solving and competitive programming skills.</li></ul>
+      </div>
+    </div>
+
+    <div class="record">
+      <div class="when">Certifications</div>
+      <div class="what">
+        <ul>
+          <li>Complete Data Science, Machine Learning, DL, NLP Bootcamp — Krish Naik (Udemy)</li>
+          <li>The Ultimate Job Ready Data Science Course — CodeWithHarry</li>
+          <li>Complete Python Bootcamp — CodeWithHarry</li>
+        </ul>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact"><div class="wrap">
+    <div class="sec-head">
+      <h2>Get in touch</h2>
+      <span class="note">open to AI/ML and Generative AI roles, 2027</span>
+    </div>
+    <div class="contact-grid">
+      <div class="cline">
+        <span class="lbl">Email</span>
+        <span class="val" id="email">rohitsinghnov827@gmail.com</span>
+        <button class="copy" data-copy="email">Copy</button>
+      </div>
+      <div class="cline">
+        <span class="lbl">Phone</span>
+        <span class="val" id="phone">+91 7976049430</span>
+        <button class="copy" data-copy="phone">Copy</button>
+      </div>
+      <div class="cline">
+        <span class="lbl">GitHub</span>
+        <a class="val" href="https://github.com/rohitrocker" target="_blank" rel="noopener">github.com/rohitrocker</a>
+      </div>
+      <div class="cline">
+        <span class="lbl">LinkedIn</span>
+        <a class="val" href="https://linkedin.com/in/rohit-singh-a97" target="_blank" rel="noopener">linkedin.com/in/rohit-singh-a97</a>
+      </div>
+    </div>
+  </div></section>
+
+  <div class="wrap"><footer>
+    <span>Rohit Singh — AI/ML &amp; Generative AI Engineer</span>
+    <span>Greater Noida, India</span>
+  </footer></div>
+
+</main>
+
+<script>
+document.querySelectorAll(".copy").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var el = document.getElementById(btn.getAttribute("data-copy"));
+    if(!el) return;
+    var text = el.textContent.trim();
+    var done = function(){
+      var prev = btn.textContent;
+      btn.textContent = "Copied";
+      setTimeout(function(){ btn.textContent = prev; }, 1400);
+    };
+    var fallback = function(){
+      try{
+        var r = document.createRange();
+        r.selectNodeContents(el);
+        var s = window.getSelection();
+        s.removeAllRanges(); s.addRange(r);
+        btn.textContent = "Selected — press Ctrl/Cmd+C";
+        setTimeout(function(){ btn.textContent = "Copy"; }, 2200);
+      }catch(e){}
+    };
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    }catch(e){ fallback(); }
+  });
+});
+</script>
+
+</body>
+</html>
